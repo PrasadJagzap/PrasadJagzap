@@ -64,13 +64,6 @@ src="https://github-readme-stats-salesp07.vercel.app/api?username=prasadjagzap&t
 </div>
 ---
 
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasadjagzap&custom_title=Prasad's%20Contribution%20Graph&bg_color=0D1117&color=6366f1&line=8b5cf6&point=c9d1d9&area_color=8b5cf6&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
----
-
 ## 🏆 Achievements
 
 ---
