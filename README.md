@@ -1,6 +1,6 @@
 <h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
  I'm Prasad Jagzap</h1>
-<h3 align="center">🚀 Full Stack Developer | Open-Source Learner | Tech Explorer</h3>
+<h3 align="center">🚀 Software Engineer | Open-Source Learner | Tech Explorer</h3>
 
 
 <div align="center">
@@ -11,15 +11,8 @@
 <img src="https://img.shields.io/badge/Profile-Active-success?style=for-the-badge&logo=vercel&logoColor=white"/>
 </div>
 
----
 
-## 🧑‍💻 About Me
 
-* 🌱 Currently learning **Web Development & Software Engineering**
-* 🔭 Building real-world projects and improving daily
-* 🤝 Open to collaboration on beginner & open-source projects
-* 💬 Ask me about **HTML, CSS, JavaScript, GitHub**
-* ⚡ Goal: Become a **Professional Full Stack Developer**
 
 ---
 
