@@ -14,7 +14,7 @@ Building my skills, creating projects, and turning ideas into reality through co
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;Computer+Engineering+Student;Passionate+Problem+Solver;Always+Learning+Something+New" alt="Typing SVG" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=PrasadJagzap&label=Profile%20Views&color=0e75b6&style=flat)
 
 </div>
 
