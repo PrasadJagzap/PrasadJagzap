@@ -37,43 +37,61 @@ My goal is to become a skilled **Software Engineer** by continuously learning, d
 
 ---
 
-## 🛠️ Technical Skills
 
-### Programming Languages
+## ☕ Technical Skills – Java Developer
 
+### Programming Language
 <p>
-<img src="https://skillicons.dev/icons?i=java,js" />
+  <img src="https://skillicons.dev/icons?i=java" />
 </p>
 
-### Web Development
+### Java Development
+- Core Java
+- Object-Oriented Programming (OOP)
+- Collections Framework
+- Exception Handling
+- Multithreading
+- Java 8 Features
+- JDBC
+- File Handling
+- Java Stream API
 
+### Backend Development
+- Spring Framework
+- Spring Boot
+- Spring MVC
+- Spring Data JPA
+- Hibernate
+- RESTful APIs
+
+### Database
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
 </p>
 
-### Database & Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
-</p>
+- SQL
+- Database Management
+- CRUD Operations
+- Relational Database Concepts
 
 ### Development Tools
-
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,maven" />
 </p>
 
-### Core Computer Science Concepts
+- IntelliJ IDEA
+- Eclipse IDE
+- Apache Maven
+- Git & GitHub
+- Postman
 
+### Core Computer Science Concepts
 - Data Structures and Algorithms
-- Object-Oriented Programming (OOP)
+- Object-Oriented Design
 - Database Management Systems (DBMS)
 - Operating Systems
 - Computer Networks
 - Software Engineering Principles
-- Problem Solving
-
----
 
 ## 🚀 What I'm Currently Working On
 
