@@ -103,19 +103,6 @@ My goal is to become a skilled **Software Engineer** by continuously learning, d
 
 ---
 
-## 📌 Featured Projects
-
-Here are some of my projects and development experiments.
-
-<!-- Replace these examples with your actual repositories -->
-
-| Project | Description | Technologies |
-|---|---|---|
-| Project 1 | Add your project description here | Add tech stack |
-| Project 2 | Add your project description here | Add tech stack |
-| Project 3 | Add your project description here | Add tech stack |
-
----
 
 ## 📊 GitHub Statistics
 
