@@ -42,7 +42,7 @@ My goal is to become a skilled **Software Engineer** by continuously learning, d
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js" />
+<img src="https://skillicons.dev/icons?i=java,js" />
 </p>
 
 ### Web Development
