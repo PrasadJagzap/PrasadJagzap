@@ -10,7 +10,7 @@
  
 <img src="https://img.shields.io/badge/Year-3rd_Year_B.Tech-7c3aed?style=for-the-badge&labelColor=0d1117" />
 <img src="https://img.shields.io/badge/Focus-Java_%7C_Spring_Boot-00b4d8?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Status-Open_to_Internships-10b981?style=for-the-badge&labelColor=0d1117" />
+
  
 <br/>
  
