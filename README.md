@@ -21,6 +21,7 @@
  
 <br/><br/>
  
+<img src="https://streak-stats.demolab.com?user=PrasadJagzap&hide_border=true&card_width=100&card_height=170" height="28" /><br>
 <img src="https://komarev.com/ghpvc/?username=PrasadJagzap&label=Profile%20Views&color=7c3aed&style=flat" />
  
 </div>
@@ -76,6 +77,11 @@ My goal is to become a skilled **Software Engineer** by continuously learning, d
 - Gain industry experience through internships.
 - Contribute to open-source projects.
 - Continuously learn and adapt to emerging technologies.
+
+
+
+
+
  
 ---
  
