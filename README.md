@@ -25,7 +25,7 @@
 <img src="https://komarev.com/ghpvc/?username=PrasadJagzap&label=Profile%20Views&color=7c3aed&style=flat" />
 
 
-[![Click Counter](https://img.shields.io/badge/♥-0-green?style=for-the-badge)](YOUR_COUNTER_URL)
+
  
 </div>
  
