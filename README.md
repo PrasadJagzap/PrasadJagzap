@@ -23,6 +23,9 @@
  
 <img src="https://streak-stats.demolab.com?user=PrasadJagzap&hide_border=true&card_width=100&card_height=170" height="28" /><br>
 <img src="https://komarev.com/ghpvc/?username=PrasadJagzap&label=Profile%20Views&color=7c3aed&style=flat" />
+
+
+[![Click Counter](https://img.shields.io/badge/♥-0-green?style=for-the-badge)](YOUR_COUNTER_URL)
  
 </div>
  
