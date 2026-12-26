@@ -56,7 +56,7 @@ My goal is to become a skilled **Software Engineer** by continuously learning, d
 |---|---|
 | **Language** | Java |
 | **Java Development** | Core Java · OOP · Collections Framework · Exception Handling · Multithreading · Java 8 Features · JDBC · File Handling · Stream API |
-| **Backend** | Spring Framework · Spring Boot · Spring MVC · Spring Data JPA · Hibernate · RESTful APIs |
+| **Backend** | Spring Framework · Spring Boot · Hibernate · RESTful APIs |
 | **Database** | MySQL · PostgreSQL · SQL · CRUD Operations · Relational Database Concepts |
 | **Tools** | IntelliJ IDEA · Eclipse IDE · Apache Maven · Git & GitHub · Postman |
 | **Core CS** | Data Structures and Algorithms · Object-Oriented Design · DBMS · Operating Systems · Computer Networks · Software Engineering Principles |
